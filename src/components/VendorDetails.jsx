@@ -283,6 +283,7 @@ const VendorDetails = ({ vendor, onDelete }) => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-950 ">
+       <title>Vendor Details</title>
       <div className="mx-auto">
         {/* Vendor Details Card */}
         <div className="bg-gray-800 shadow-2xl overflow-hidden border border-gray-700">

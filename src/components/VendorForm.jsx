@@ -56,11 +56,12 @@ const VendorForm = ({ vendor = null, onSave,onClose,onVendorAdded }) => {
       return;
     }
 
-    const mobileRegex = /^[0-9]{10}$/;
-    if (!mobileRegex.test(formData.vendor_contact_number)) {
-      alert("Please enter a valid 10-digit mobile number");
-      return;
-    }
+    const mobileRegex = /^[6-9]\d{9}$/;
+if (!mobileRegex.test(formData.vendor_contact_number)) {
+  alert("Please enter a valid 10-digit Indian mobile number");
+  return;
+}
+
 
     try {
       const data = new FormData();

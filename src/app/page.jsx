@@ -73,6 +73,7 @@ const VendorList = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-950">
+       <title>Vendor List</title>
       <div className="py-8 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-row justify-between items-start md:items-center mb-6 gap-4">
